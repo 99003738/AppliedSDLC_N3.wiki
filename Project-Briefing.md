@@ -39,9 +39,23 @@ This folder have the starting implementation part or rather to say that form her
  
 This folder contain the test criteria for testing the defined requirements. The folder can be read by following steps.
 
-Step 1: Corresponding each high level requirements there is a unique test ID present and the test criteria for them.
-Step 2: Since all the things done in the tabular format therefore it is easily to find out what is the input and expected output.
-Step 3: All the requirements contain the basic inputs to pass the criteria and also the corner test cases and boundary test cases for each and every 
+* Step 1: Corresponding each high level requirements there is a unique test ID present and the test criteria for them.
+* Step 2: Since all the things done in the tabular format therefore it is easily to find out what is the input and expected output.
+* Step 3: All the requirements contain the basic inputs to pass the criteria and also the corner test cases and boundary test cases for each and every 
         problem requirements.
 
-## 
+## Implementation
+
+This folder contain the actual implementation part in form of C coding. All the requirements are covered in this folder according to the folder hierarchy
+which is explained below:
+* Inc - Contains all the header files of requirements done by each and individual contributors. All the porotype declaration, Macros definition and Global variable declaration are done here only.
+
+* Src - This folder contain the corresponding C file for each and every problem statements done by the individual contributors. In this all the definition of the corresponding function are included.
+
+* Test- This folder have all the individual test cases done by the contributor. The files contain all the test condition as given in the Test plan folder with boundary cases and corner test cases. In this we have used the a test framework known as unity test frame.
+
+* Unity - This is a package which help to automate the checking of test cases. 
+
+* Project main- Files contain the actual starting position from where the execution start begin.
+
+* Makefile - This is the file which is responsible for integrating all the header, source, and test cases file into one so that all the files get executed successfully. This is where our linker and compiler work for creating the final executable file.
